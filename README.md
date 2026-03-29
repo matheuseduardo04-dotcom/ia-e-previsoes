@@ -1,4 +1,4 @@
-# Projeto de IA para Score de Credito
+# Projeto de IA para Score de Crédito
 
 Este projeto usa Python e machine learning para prever o score de credito de clientes de um banco com base em dados historicos. A analise foi feita em notebook, usando `pandas` para tratamento dos dados e `scikit-learn` para treinamento dos modelos.
 
